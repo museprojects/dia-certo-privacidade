@@ -1,9 +1,13 @@
-# Dia Certo — Política de privacidade
+# Dia Certo — Política de privacidade e Termos de Uso
 
-Página pública da política de privacidade do app **Dia Certo: Lembretes e Remédio**
-(Google Play), publicada pelo GitHub Pages.
+Páginas públicas do app **Dia Certo: Lembretes e Contas** (Google Play),
+publicadas pelo GitHub Pages:
 
-O texto é o mesmo da tela do app (Mais › Política de privacidade). Não edite o
-`index.html` à mão: ele é gerado pelo script `npm run politica` do repositório do app.
+- `index.html` — Política de privacidade;
+- `termos.html` — Termos de Uso.
+
+Uma página aponta para a outra. Os textos são os mesmos das telas do app
+(Mais › Política de privacidade e Mais › Termos de uso). Não edite os arquivos
+à mão: eles são gerados pelo script `npm run politica` do repositório do app.
 
 Contato: ideiarapps@gmail.com
